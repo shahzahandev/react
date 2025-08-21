@@ -1,0 +1,112 @@
+#do{
+    padding: 100px 0 100px 0;
+    background: #F6F5FF;
+}
+#do .do-content {
+    margin-top: 50px;
+}
+#do .do-content h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #141135;
+}
+#do .do-content p{
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #6C7D93;
+    line-height: 32px;
+    letter-spacing: .5px;
+    margin-top: 50px;
+    width: 350px;
+}
+#do .do-content button{
+    padding: 14px 28px;
+    background: #1BBF00;
+    font-family: "Open Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #ffffff;
+    border-radius: 100px;
+    border: 2px solid #1BBF00;
+    cursor: pointer;
+    text-transform: capitalize;
+    margin-top: 41px;
+    transition: all .5s;
+}
+#do .do-content button:hover{
+     border: 2px solid #1BBF00;
+     background: transparent;
+     color: #141135;
+}
+#do .do-box{
+    padding: 48px 46px;
+    background: #ffffff;
+    border-radius: 20px;
+    transition: all 0.8s linear;
+    cursor: pointer;
+}
+#do .do-box:hover{
+    background: #6B62C5;
+}
+#do .do-box:hover h5{
+    color: #FAFAFE;
+}
+#do .do-box:hover p{
+    color: #E6E5F3;
+}
+#do .do-box:hover a{
+    color: #FAFAFE;
+}
+#do .do-box:hover a::after{
+    width: 120px;
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+    background: rgba(255, 255, 255, 0.304);
+    transition: all .8s ease-in-out;
+}
+#do .do-box h5{
+    font-family: "Open Sans", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #141135;
+    margin-top: 32px;
+}
+#do .do-box .last-heading{
+    margin-top: 30px;
+}
+#do .do-box p{
+    font-family: "Paprika", system-ui;   
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #726E9E;
+    width: 257px;
+    margin: 0 auto;
+    margin-top: 16px;
+}
+#do .do-box a{
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #141135;
+    margin-top: 13px;
+    position: relative;
+    z-index: 1;
+}
+#do .do-box a::after{
+    content: "";
+    position: absolute;
+    top: -8px; right: -11px;
+    height: 40px;
+    width: 27px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    background: rgba(27, 191, 0, .4);
+    z-index: -1;
+
+}

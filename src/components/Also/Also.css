@@ -1,0 +1,98 @@
+#also{
+    padding: 100px;
+    position: relative;
+    background: #F9F9FB;
+}
+#also .also-banner img{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+#also .row{
+    margin-left: 50px;
+}
+#also .also-heading h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 65px;
+    letter-spacing: -2px;
+    color: #030314;
+    margin-top: 48px;
+}
+#also .also-content{
+    margin-top: 64px;
+}
+#also .also-content .box{
+    width: 379px;
+    height: 220px;
+    background: #C4C4C4;
+    border-radius: 20px;
+    z-index: 88888;
+}
+#also .also-content .also-text{
+    margin-left: 80px;
+    z-index: 99999;
+}
+#also .also-content .also-text ul{
+    gap: 20px;
+}
+#also .also-content .also-text ul li{
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 25px;
+    color: #726E9E;
+    transition: all .5s linear;
+    cursor: pointer;
+}
+#also .also-content .also-text ul .news{
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 25px;
+    color: #1BBF00;
+}
+#also .also-content .also-text ul li:hover{
+    font-weight: 500;
+    line-height: 25px;
+    color: #1BBF00;
+}
+#also .also-content .also-text h3{
+    font-family: "Open Sans", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 55px;
+    letter-spacing: -1.5px;
+    color: #141135;
+    width: 504px;
+    margin-left: 30px;
+}
+#also .also-content .also-text a{
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0;
+    color: #141135;
+    margin-top: 16px;
+    margin-left: 30px;
+    position: relative;
+}
+#also .also-content .also-text a::after{
+    content: "";
+    position: absolute;
+    top: -6px; right: -10px;
+    width: 27px;
+    height: 40px;
+    background: rgba(37, 244, 5, 0.3);
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+}
+#also .also-content .also-text:hover a::after{
+    width: 120px;
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+    background: rgba(37, 244, 5, 0.2);
+    transition: all .8s ease-in-out;
+}

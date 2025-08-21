@@ -1,0 +1,105 @@
+#slider {
+    position: relative;
+}
+#slider .slider-box{
+    padding-top: 100px;
+    background: #F9F9FB;
+}
+#slider .slider-content{
+    border-radius: 20px;
+    padding: 100px 134px 56px 148px;
+    background: #ffffff;
+    margin-top: 153px;
+    margin-bottom: 56px;
+    margin-left: 100px;
+    position: relative;
+    box-shadow: -15px 30px 50px 0 rgba(171, 175, 199, .3);
+}
+#slider .slider-heading h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #141135;
+    margin-left: 150px;
+}
+#slider .slider-content img{
+    position: absolute;
+    top: -5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#slider .photo{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+#slider .slider-content i{
+    color: #FF7628;
+    font-size: medium;
+    margin-top: 120px;
+}
+#slider .slider-content p{
+    font-family: "Paprika", system-ui;   
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 40px;
+    color: #726E9E;
+    width: 800px;
+    margin: 0 auto;
+    margin-top: 34px;
+    margin-left: -80px;
+}
+#slider .slider-content h4{
+    font-family: "Open Sans", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #221A2C;
+    margin-top: 48px;
+}
+#slider .slider-content h6{
+    font-family: "Paprika", system-ui;   
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+    color: #726E9E;
+    margin-top: 5px;
+}
+.carousel-control-prev{
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+    background: #1BBF00;
+    filter: var(--bs-carousel-control-icon-filter);
+    border-radius: 50%;
+    opacity: .5;
+    transition: opacity .15s ease;
+}
+.carousel-control-next{
+    position: absolute;
+    top: 50%;
+    right: -10%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+    background: #1BBF00;
+    filter: var(--bs-carousel-control-icon-filter);
+    border-radius: 50%;
+    opacity: .5;
+    transition: opacity .15s ease;
+}

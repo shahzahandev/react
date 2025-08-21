@@ -1,0 +1,86 @@
+#choose{
+    padding: 100px 0 91px 0;
+    background: #fdfdfd;
+    position: relative; 
+    z-index: 1;
+}
+#choose .choose-banner img{
+    position: absolute;
+    top: 0;left: 0;
+    z-index: -1;
+}
+#choose .choose-left{
+    padding: 21px 146px 21px 28px;
+    transition: all .5s;
+    z-index: 6;
+}
+#choose .choose-left:hover{
+    background: #ffffff;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    border-radius: 12px;
+}
+#choose .choose-left .cricle{
+    width: 25px;
+    height: 25px;
+    background: #1BBF00;
+    border-radius: 50%;
+    position: relative;
+}
+#choose .choose-left .cricle::after{
+    content: "";
+    position: absolute;
+    top: 0; left: 50%;
+    background-color: #CBC8F0;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+}
+#choose .choose-left p{
+    font-family: "Paprika", system-ui;   
+    font-size: 18px;
+    font-weight: 400;  
+    color: #726E9E;
+    line-height: 30px;
+    letter-spacing: 0;
+    width: 319px;
+    margin-left: 37px;
+}
+#choose .choose-right{
+    margin-left: 186px;
+}
+#choose .choose-right h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: auto;
+    color: #141135;
+}
+#choose .choose-right p{
+    font-family: "Paprika", system-ui;   
+    font-size: 18px;
+    font-weight: 400;  
+    line-height: 30px;
+    color: #726E9E;
+    margin-top: 30px;
+}
+#choose .choose-right button{
+    padding: 14px 28px;
+    background: #1BBF00;
+    border: 2px solid #1BBF00;
+    font-family: "Open Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #ffffff;
+    border-radius: 100px;
+    cursor: pointer;
+    text-transform: capitalize;
+    margin-top: 41px;
+    transition: all .5s;
+}
+#choose .choose-right button:hover{
+    background: transparent;
+    color: #141135;
+     border: 2px solid #1BBF00;
+}

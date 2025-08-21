@@ -1,0 +1,54 @@
+#plan{
+    padding: 100px;
+    background: #F9F9FB;
+}
+#plan .plan-heading h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #141135;
+}
+#plan .plan-content{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background: #ffffff;
+    margin-top: 64px;
+    border-radius: 20px;
+    transition: all .5s linear;
+     cursor: pointer;
+}
+#plan .plan-content:hover{
+    background: #6B62C5;
+}
+#plan .plan-content:hover h3{
+    color: #ffffff;
+}
+#plan .plan-content:hover p{
+    color: #ffffff;
+}
+#plan .plan-content img{
+    margin-top: 20px;
+}
+#plan .plan-content span{
+    font-size: 24px;
+    line-height: 25px;
+    font-weight: 500;
+    color: #1BBF00;
+}
+#plan .plan-content h2{
+    font-size: 40PX;
+    line-height: 50px;
+    font-weight: 900;
+    color: #1BBF00;
+    margin-top: 20px;
+}
+#plan .plan-content p{
+    font-family: "Paprika", system-ui;   
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #726E9E;
+    width: 232px;
+    margin: 0 auto;
+    margin-top: 20px;
+}

@@ -1,0 +1,58 @@
+#banner{
+    background: url(../images/banner.jpg)no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 246px;
+    padding-bottom: 254px;
+    position: relative;
+    z-index: 1;
+}
+#banner::after{
+    content: "";
+    position: absolute;
+    top: 0;left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(107, 98, 197, 0.8);
+    z-index: -1;
+}
+#banner .banner-deatail h1{
+    font-family: "Open Sans", sans-serif;
+    font-size: 84px;
+    font-weight: bold;
+    color: #FAFAFE;
+    line-height: 100px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+#banner .banner-deatail p{
+    font-family: "Paprika", system-ui;   
+    font-size: 24px;
+    font-weight: 400;  
+    color: #E6E5F3;
+    line-height: 40px;
+    width: 715px;
+    margin: 0 auto;
+}
+#banner .btns button{
+    font-family: "Open Sans", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 600;
+    padding: 20px 40px;
+    background: #1BBF00;
+    border-radius: 100px;
+    transition: all .5s;
+    text-transform: capitalize;
+    border: 2px solid #1BBF00;
+    margin-top: 16px;
+}
+#banner .btns button:hover{
+    background: transparent;
+    border: 2px solid #1BBF00;
+}
+#banner .btnone{
+    margin-right: 28px;
+}

@@ -1,0 +1,66 @@
+#impact{
+    padding-top: 91px;
+    padding-bottom: 109px;
+    position: relative;
+    background: #F6F5FF ;
+    z-index: -1;
+}
+#impact .impact-img img{
+    position: absolute;
+    bottom: 0; right: 0;
+    z-index: -1;
+}
+#impact .impact-text h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #141135;
+}
+#impact .impact-text p{
+    font-family: "Paprika", system-ui;   
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #726E9E;
+    width: 558px;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+#impact .left-part{
+    margin-top: 78px;
+}
+#impact .impact-left img{
+   width: 63px;
+   height: 63px;
+}
+#impact .impact-left .impact-para{
+    margin-left: 35px;
+}
+#impact .impact-left .impact-para h2{
+    font-family: "Open Sans", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #141135;
+    line-height: 36px;
+}
+#impact .impact-left .impact-para p{
+    font-family: "Paprika", system-ui;   
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #726E9E;
+    width: 343px;
+    margin-top: 20px;
+}
+#impact .impact-left .impact-para .second-text{
+    width: 309px;
+}
+#impact .second-content{
+    margin-top: 40px;
+}
+#impact .impact-right{
+    margin-top: 96px;
+}
+#impact .impact-right img{
+    z-index: 99999;
+}

@@ -1,0 +1,31 @@
+/* counter-part start */
+#counter{
+    padding: 282px 0;
+    position: relative;
+}
+#counter .counter-deatail h3{
+    font-family: "Open Sans", sans-serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 68px;
+    color: #1BBF00;
+}
+#counter .counter-deatail p{
+    font-family: "Open Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: #141135;
+    line-height: 40px;
+}
+#counter .right-banner img{
+    position: absolute;
+    top: 0;right: 0;
+    z-index: -1;
+}
+#counter .counter-deatail{
+    border-right: 5px solid rgba(79, 88, 95, .3);
+}
+#counter .counter-last{
+     border-right: none!important;
+}
+/* counter-part end-----------------------*/

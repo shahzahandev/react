@@ -1,0 +1,66 @@
+#last{
+    padding-top: 144px;
+    padding-bottom: 57px;
+    background: #48409C;
+}
+#last .last-left{
+    display: flex;
+    flex-direction: column;
+}
+#last .last-left img{
+    width: 135px;
+    height: 73px;
+}
+#last .last-left p{
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 180%;
+    color: #FEFEFE;
+    width: 449px;
+    margin-top: 44px;
+}
+#last .col-lg-7{
+    gap: 100px;
+    margin-left: -30px;
+}
+#last .last-right{
+    flex-direction: column;
+}
+#last .last-right h3{
+    font-family: "Open Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 140%;
+    color: #FEFEFE;
+    margin-left: 30px;
+}
+#last .last-right ul{
+    display: flex;
+    margin-top: 48px;
+    flex-direction: column;   
+}
+#last .last-right ul li{
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 120%;
+    color: #FEFEFE;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+#last .last-box{
+    margin-top: 80px;
+}
+#last .last-box h6{
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 180%;
+    color: #FEFEFE;
+    cursor: pointer;
+}
+#last .last-box .last-para{
+    margin-left: 490px;
+    gap: 60px;
+}
